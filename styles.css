@@ -18,7 +18,7 @@ body {
   color: var(--texto);
   background-color: var(--noche);
   /* Tu imagen de referencia como fondo fijo */
-  background-image: linear-gradient(rgba(5, 11, 36, .35), rgba(5, 11, 36, .55)), url("fondo.jpg");
+  background-image: linear-gradient(rgba(5, 11, 36, .35), rgba(5, 11, 36, .55)), url("estrellado.jpg");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
